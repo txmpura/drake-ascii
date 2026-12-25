@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Drake — ASCII Archive</title>
+  <link rel="icon" href="assets/owl.svg">
+  <link rel="preload" href="assets/ibmplexmono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/covers/habibti.jpg" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="art.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 class="brand"><img width="42" height="44" src="assets/owl.svg" alt="">
+      <strong>DRAKE</strong><span>ASCII Archive</span>
+    </h1>
+    <button id="back" hidden>
+      <svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg> Gallery
+    </button>
+    <div class="tools">
+      <button id="motion" role="switch" aria-checked="true">Motion<span></span></button>
+      <button id="fullscreen" aria-label="Enter fullscreen" title="Enter fullscreen">
+        <svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6m0 6h-6v6m-6 0v-6H3"/></svg>
+      </button>
+    </div>
+  </header>
+  <main aria-label="Album gallery">
+    <div class="stage">
+      <div class="print">
+        <canvas aria-label="Habibti in ASCII. A pair of eyes behind overlapping strips of golden masking tape." role="img"></canvas>
+        <span class="mark"></span><span class="mark"></span><span class="mark"></span><span class="mark"></span>
+        <button class="cover" aria-label="Open Habibti and load Fortworth"></button>
+        <p class="art-status" role="status">Rendering artwork…</p>
+      </div>
+      <button class="caption" aria-label="Open album Habibti, Fortworth">
+        <span>
+          <span class="title">Habibti</span>
+          <span class="track">
+            <svg viewBox="0 0 22 20"><path d="M1 9v2m4-6v10M9 1v18m4-13v8m4-11v14m4-9v4"/></svg>
+            <span class="song">Fortworth</span> <span class="year">2026</span>
+          </span>
+        </span>
+        <span class="expand"><svg viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      </button>
+    </div>
+    <section class="listen" hidden aria-label="Listen to Fortworth">
+      <h2 class="title">Habibti</h2>
+      <p class="credit"><span class="artist">Drake</span> <span class="year">2026</span></p>
+      <div id="player"><p role="status">Loading Fortworth…</p></div>
+      <a href="https://open.spotify.com/track/0F1rlXkOcI1Iqfz9Y3BdO4" target="_blank" rel="noopener">
+        Fortworth on Spotify <svg viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg>
+      </a>
+      <nav aria-label="Album navigation">
+        <button><svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg> Previous</button>
+        <button>Next <svg viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+      </nav>
+    </section>
+  </main>
+  <footer>
+    <p class="hint">
+      <svg viewBox="0 0 24 24"><path d="m4 3 16 9-7 1-4 7Z"/></svg>
+      <span class="mouse">Move cursor over art</span><span class="touch">Drag on art</span>
+    </p>
+    <label>Density<input type="range" id="density" min="0" max="10" value="6" aria-label="Character density"></label>
+  </footer>
+</body>
+</html>
+
+
